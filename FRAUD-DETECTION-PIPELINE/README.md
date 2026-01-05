@@ -29,7 +29,7 @@ Traditionally, businesses relied on rules alone to block fraudulent payments. To
 
 **False positives**: Using lots of rules tends to result in a high number of false positives - meaning you’re likely to block a lot of genuine customers. For example, high-value orders and orders from high-risk locations are more likely to be fraudulent. But if you enable a rule which blocks all transactions over $500 or every payment from a risky region, you’ll lose out on lots of genuine customers’ business too.
 
-**Fixed outcomes**: The thresholds for fraudulent behavior can change over time - if your prices change, the average order value can go up, meaning that orders over $500 become the norm, and so rules can become invalid. Rules are also based on absolute yes/no answers, so don’t allow you to adjust the outcome or judge where a payment sits on the risk scale.
+**Fixed outcomes**: The thresholds for fraudulent behavior can change over time - if your prices change, the average order value can go up, meaning that orders over $500 become the norm, and so rules can become invalid. Rules are also based on absolute yes/no answers, so don’t allow you to adjust the outcome or judge where a payment sits on the risk scale. 
 
 **Inefficient and hard to scale**: Using a rules-only approach means that your library must keep expanding as fraud evolves. This makes the system slower and puts a heavy maintenance burden on your fraud analyst team, demanding increasing numbers of manual reviews. Fraudsters are always working on smarter, faster, and more stealthy ways to commit fraud online. Today, criminals use sophisticated methods to steal enhanced customer data and impersonate genuine customers, making it even more difficult for rules based on typical fraud accounts to detect this kind of behavior.
 
@@ -131,3 +131,6 @@ A: Start with simpler models (e.g., Logistic Regression) and progressively try m
 
 Q: Is it necessary to complete all optional tasks?
 A: No, focus on core tasks first. Optional tasks are for those who finish early or want extra challenges.
+
+
+...
